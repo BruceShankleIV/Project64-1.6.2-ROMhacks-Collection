@@ -1,0 +1,32 @@
+Changes since initial SMSR version:
+*Fixed crashing on startup for some emulators, mostly mobile devices
+*Fixed King Whomp and Whomps freezing the game
+*Fixed areas with Star Replicas freezing
+*Fixed all video lag common in PJ64
+*Patched camera, no need for the 'SMSR Camera Control' code
+*Music does not stop after zooming in or talking to an NPC
+*Fixed Star Replicas appearing before intended
+*Vanish Cap area plays the correct music when first entered
+*Fixed star door collision
+*Softened Mario's shading
+*Corrected drums in Mushroom Mountain Town music
+*Improved camera code, wall jumps are better and no auto rotate
+*Objects stay active at edge of screen, fixes Handroid and rising lava
+*First and second boss spawn keys correctly
+*Fixed incorrect effects in certain levels
+*Fixed Piranha Plant collision
+*Added a small reward for collecting every star
+*All levels are shaded correctly
+*Press L on file select to enable hard mode
+*Improved camera angle
+*Trajectory of platforms, KTQ and Penguin always behave correctly
+*Further improvements to camera
+*Improvements for widescreen display
+*Sound effects work during the final boss
+*Cannons play the correct sounds
+*Changed Hard Mode activation to prevent confusion
+*Boss in snow level is always defeated when knocked off the tower
+*Ground pound is ended after smashing through an object
+*Fixed a faulty warp in course 15
+*Fixed collision on a vine in jungle level
+*Added tree shadows
