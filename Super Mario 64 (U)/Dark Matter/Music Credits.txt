@@ -1,0 +1,85 @@
+SM64 DARK MATTER - MUSIC CREDIT :
+
+STAGE:
+Area: 		Game					Title				SM64 importer  		midi creator
+											(if not me)		(if ported by me)
+OVERWORLD:
+Main1:		Mother					Pollyanna			PablosCorner 		-
+Main2:		Banjo-Tooie				Isle O' Hags			cpuHacka101		-
+Main2(night):	Digimon World				Night Time In File City 	-			Cuddly Battleship Kattywampus
+
+COURSE 1:
+Main:		Cave Story				On to Grasstown 		-			Three-Headed-Monkey
+Sub1(cave): 	Pokemon Mystery Dungeon: EoT/D		Lower Brine Cave		VanessaWolfe2015	-
+Sub2(hive):	Space Station Silicon Valley  		Penguin Playpen			-			Phillip Utting
+
+COURSE 2:
+Main: 		Donkey Kong Country 2  			Forest Interlude		sm64pie			-
+Sub:		Super Mario Odyssey  			Run Jump Throw 1		-			Kuppa
+
+COURSE 3:
+Main:		Super Mario Sunshine 			Ricco Harbor			-			Dave Phaneuf
+Sub:		Donkey Kong Country: Tropical Freeze 	Amiss Abyss			-			XiaoMigros
+
+COURSE 4:
+Main: 		Super Paper Mario			Sammer Kingdom			sm64pie			-
+Sub1(temple):	Mario Maker 2				Desert (SMW)			-			Lu9
+Sub2(pipe):	Super Mario Bros			Undergrounds			Marioshub		-
+
+COURSE 5:
+Main:		Celeste					Reach for the Summit		-			Blaz3s
+Sub1(ravine):	Mega Man ZX				Metallic Soul (Biometal)	mosky2000		-
+Sub2(palace):	Paper Mario				Crystal Palace			-			Andrew Lim
+
+COURSE 6:
+Main:		Super Meat Boy		 		Betus Blues (Ch 2 Light World)	-			VetoedCarotene
+Sub1(furnace): 	Mickey Mania				The Mad Doctor			-			Robert Hansson
+Sub2(mine):	Mario Kart 64				Choco Mountain			cpuHacka101		-
+Sub3(dough):	A Hat in Time				Train Rush			TheNail			-
+Sub4(purple):	Jazz Jackrabbit 2			Lab Rat				-			MaliceX
+
+COURSE 7:
+Main1(day):	Final Fantasy X				Between Ordeals			-			Keibee
+Main2(night):	Final Fantasy X				Between Ordeals			-			Keibee
+Sub(tower):	Legend of Zelda: Ocarina of Time	Windmill Hut			ShrooboidBrat		-
+
+COURSE 8:
+Main:		Wario World				Greenhorn forest		-			Txai
+Sub1(Tent):	Legend of Zelda: Majora's Mask		Music Box House			-			Matt Rankin
+Sub2(Snuffit):	Skeleton Boomerang			Disco Necropolis		-			+ Tek
+Sub3(Boo): 	Super Mario Maker			Ghost House			ShrooboidBrat		-
+Sub4(100c):	DanceDanceRevolution: Mario Mix		Destruction Dance		-			Jace
+
+COURSE 9:
+Main:		The Messenger				Bamboo Boogaloo (Bamboo Creek)	-			JazzyJamboree
+
+SECRET 1:
+Main:		Snowboard Kids				Big Snowman			DobieMeltfire		-
+
+SECRET 2:
+
+VC:
+Main: 		The Curse of Monkey Island		A Pirate I was meant to be	-			HighLand Production
+Sub1(switch):	Undertale				Waterfall			MariosHub		-
+
+WC:
+Main: 		Sonic Adventure				Windy Hill (Windy Valley Act 1)	mosky2000		-
+
+B1 :
+Intro:		Paper Mario				Forever Forest			-			ViNCiUSKP_&_WATCH
+Main:		Castlevania: Circle of the Moon		Clockwork			mosky2000		-
+Boss: 		Hollow Knight				Mantis Lord			-			jukmifgguggh
+
+B2 :
+Intro:		Hollow Knight				Soul Sanctum			-			Relaxgineer
+Main:		Croc: Legend Of the Gobbos		Demon Itsy 			-			Picopanpipe
+Boss:		Mega Man Legends			Juno Last Battle Physique	Rmn96			-
+
+END: 		Super Mario Land			Ending				-			Teck
+
+MISC:
+File Select:	Mystical Ninja Starring Goemon		Flowery Oedo, the Lost Village	-			Iceplug
+Star Select:	Lufia and the Fortress of Doom		Shopping theme			-			SinclairC
+Shell ride:	Sonic Colors				Aquarium Park Act 1		mosky2000		-
+Wing/VanishCap:	Marble Madness				Beginner Race			-			Tomatzu
+Boss : 		Conker's Bad Fur Day			The Great Mighty Poo		-			Mark Jansen
